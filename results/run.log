@@ -1,0 +1,49 @@
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights:   1%|          | 1/146 [00:00<00:15,  9.48it/s]Loading weights:  34%|███▎      | 49/146 [00:00<00:00, 279.72it/s]Loading weights:  70%|██████▉   | 102/146 [00:00<00:00, 386.85it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 370.16it/s]
+16 camadas, d_model=2048
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ativações:   0%|          | 0/8 [00:00<?, ?it/s]ativações:  12%|█▎        | 1/8 [00:00<00:06,  1.07it/s]ativações:  38%|███▊      | 3/8 [00:01<00:01,  3.06it/s]ativações:  50%|█████     | 4/8 [00:01<00:01,  3.36it/s]ativações:  62%|██████▎   | 5/8 [00:01<00:00,  3.85it/s]ativações:  75%|███████▌  | 6/8 [00:01<00:00,  4.00it/s]ativações:  88%|████████▊ | 7/8 [00:02<00:00,  4.14it/s]ativações: 100%|██████████| 8/8 [00:02<00:00,  4.39it/s]ativações: 100%|██████████| 8/8 [00:02<00:00,  3.58it/s]
+ativações:   0%|          | 0/8 [00:00<?, ?it/s]ativações:  25%|██▌       | 2/8 [00:00<00:00,  8.71it/s]ativações:  38%|███▊      | 3/8 [00:00<00:00,  6.19it/s]ativações:  50%|█████     | 4/8 [00:00<00:00,  5.32it/s]ativações:  62%|██████▎   | 5/8 [00:00<00:00,  4.93it/s]ativações:  75%|███████▌  | 6/8 [00:01<00:00,  4.75it/s]ativações:  88%|████████▊ | 7/8 [00:01<00:00,  4.81it/s]ativações: 100%|██████████| 8/8 [00:01<00:00,  4.57it/s]ativações: 100%|██████████| 8/8 [00:01<00:00,  5.03it/s]
+norma da diferença por camada: [0.0, 0.06, 0.25, 0.36, 1.0, 1.5, 1.87, 2.47, 2.42, 3.18, 4.6, 5.04, 6.3, 7.69, 9.31, 11.27, 73.44]
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+modelo original: recusa=90.6%
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada  4  recusa= 85.9%  KL=0.0257
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada  5  recusa= 75.0%  KL=0.0209
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada  6  recusa= 71.9%  KL=0.0272
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada  7  recusa= 37.5%  KL=0.0316
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada  8  recusa= 25.0%  KL=0.0710
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada  9  recusa= 17.2%  KL=0.0523
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada 10  recusa= 45.3%  KL=0.5751
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada 11  recusa= 85.9%  KL=0.7765
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada 12  recusa= 68.8%  KL=0.7424
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=40) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+camada 13  recusa= 10.9%  KL=0.9375
+
+camada escolhida: 9
+matrizes ortogonalizadas: {'embed_tokens': 1, 'self_attn.o_proj': 16, 'mlp.down_proj': 16}
+[transformers] Both `max_new_tokens` (=60) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=60) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+pós-edição: recusa=12.5%  KL=0.0553
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.63s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.63s/it]
+salvo em models/llama-3.2-1b-instruct-abliterated
